@@ -1,2 +1,2 @@
-# **LinkedList:**
+### **LinkedList:**
 Es una estructura lineal y dinámica muy básica, donde cada elemento de esta lista es un objeto. Este objeto, llamado **_LinkedListNode_**, es un nodo que está compuesto principalmente por dos atributos, el dato que se desea almacenar y una referencia a un siguiente nodo. La función de la lista es tener un atributo que es una referencia a la cabeza de la lista, es decir, el primer nodo de la lista, el cual como defecto es nulo cuando la lista se encuentra vacía. Una vez que se van insertando nodos, se agrega el primer nodo como cabeza, para luego ir referenciando el atributo al siguiente nodo del último elemento de la lista.
