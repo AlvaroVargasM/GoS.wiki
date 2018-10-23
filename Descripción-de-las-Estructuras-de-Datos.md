@@ -6,3 +6,5 @@ Es una estructura dinámica, donde sus datos cumplen con un orden jerárquico. L
 Para la inserción de un nuevo dato, se verifica desde el primer nodo si el dato es mayor o menor a este, para poder saber si viajar por el subárbol izquierdo o derecho.
 
 ### **AVL Tree**
+Cumple con todas las características de un árbol binario de búsqueda, agregando que es un árbol balanceado. Al estar siempre equilibrado, para cada nodo la altura del subárbol izquierdo del árbol nunca difiere en más de una unidad a la altura del subárbol derecho. Así, cada nodo tiene un factor de equilibro que se obtiene de la siguiente manera: Factor Equilibrio = Altura Subárbol Derecho - Altura Subárbol Izquierdo. Los únicos valores permitidos para el factor de equilibrio son -1, 0 y 1. Si en algún momento, al insertar o eliminar un nodo del árbol esta regla se rompe, se reestablece el equilibrio con rotaciones.
+![AVL Rotations](https://upload.wikimedia.org/wikipedia/commons/c/c4/Tree_Rebalancing.gif)
