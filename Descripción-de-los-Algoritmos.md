@@ -1,1 +1,4 @@
-### **InsertionSort**
+### **SelectionSort**
+Es un algoritmo de ordenamiento que viaja de manera lineal por el vector a ordenar. Busca el elemento con menor valor de la lista y lo intercambia con el primer elemento. Luego, busca el siguiente valor mínimo y lo intercambia por el segundo elemento. En general, el algoritmo busca el mínimo elemento entre una posicion i y el final de la lista, para intercambiarlo con el elemento en la posición i.
+
+En este código, el elemento a ordenar es una _LinkedList_ de número enteros. Ese método desarrollado es capaz de ordenar la lista de manera ascendente o descendente por lo cual recibe un parámetro llamado _ascending_ que indica si la lista recibida debe de ser ordenar ascendentemente o no.
