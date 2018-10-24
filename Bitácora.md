@@ -122,7 +122,7 @@ Tipo: Documentación
 
 Descripción: Se siguió trabajando en la documentación externa
 
-Duración en horas: 2
+Duración en horas: 1
 
 ***
 
@@ -178,7 +178,7 @@ Tipo: Documentación
 
 Descripción: Se finalizo con la documentación externa.
 
-Duración en horas: 4
+Duración en horas: 2
 
 ***
 
@@ -213,4 +213,16 @@ Descripción: Se termino con el apartado visual del juego
 Duración: 5
 
 ***
+
+**Conteo de horas**
+
+Planeamiento: 1
+
+Investigación: 10
+
+Programación: 57
+
+Documentación: 12
+
+Total: 80
 
