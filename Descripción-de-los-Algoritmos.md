@@ -11,3 +11,12 @@ El algoritmo por inserción es una manera muy natural de ordenar un vector. El a
 Ejemplo del algoritmo _Insertion Sort_:
 
 ![InsertionSort](https://upload.wikimedia.org/wikipedia/commons/0/0f/Insertion-sort-example-300px.gif)
+
+### **QuickSort**
+Este algoritmo es, generalmente, más rápido y eficiente que los dos algoritmos anteriores. El funcionamiento de este algoritmo se basa en dividir el vector y el uso de un elemento en específico del vector, al que se puede llamar como pivote. 
+El algoritmo escoge un elemento como pivote para luego, dividir la lista en este elemento. Es decir, el vector queda separado en dos sublistas, una conformada por los elementos a la izquierda del pivote y otra por los elementos a su derecha.
+Este proceso se repote de forma recursiva para cada sublista, dividiéndolas en partes más pequeñas mientras contengan más de un elemento.
+
+Ejemplo del algoritmo _QuickSort_:
+
+![QuickSort Example](https://upload.wikimedia.org/wikipedia/commons/9/9c/Quicksort-example.gif)
