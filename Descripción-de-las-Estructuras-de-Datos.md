@@ -10,3 +10,13 @@ Cumple con todas las características de un árbol binario de búsqueda, agregan
 ![AVL Rotations](https://upload.wikimedia.org/wikipedia/commons/c/c4/Tree_Rebalancing.gif)
 
 ### **B-Tree**
+Este árbol se diferencia en que no es un árbol binario, si no que es un árbol m-ario, cumpliendo las siguientes características:
+* Si el nodo raíz no es una hoja, debe de tener un máximo de m hijos, pero no menos de dos hijos.
+* Todos los nodos que no son hijos (excepto la raíz) tienen entre m/2 y m hijos.
+* Un nodo que no es hoja con n-1 datos debe de tener n cantidad de hijos.
+* Todos los nodos, excepto la raíz, tienen que tener al menos (m/2)-1 datos y un máximo de m-1 datos.
+* Todos los datos en un nodo deben de estar en orden ascendente.
+* Todos los nodos hoja deben de estar al mismo nivel.
+
+Un ejemplo de un _B-Tree_
+![B-Tree Example](https://cis.stvincent.edu/html/tutorials/swd/btree/btree1.gif)
