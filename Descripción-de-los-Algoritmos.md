@@ -8,5 +8,6 @@ En este código, el elemento a ordenar es una _LinkedList_ de número enteros. E
 ### **InsertionSort**
 El algoritmo por inserción es una manera muy natural de ordenar un vector. El algoritmo por inserción inicia comparando una posición i con la posición i+1. Cuando ya hay n elementos ordenados de menor a mayor, se toma el elemento n+1 y se compara con todos los elementos ya ordenados, insertándolo después de un valor que sea menor a el, o al inicio del vector si no se encuentra un elemento menor.En este punto se inserta el elemento n+1, desplazando todos los demás.
 
-Ejemplo del algoritmo _Insertion Sort_
+Ejemplo del algoritmo _Insertion Sort_:
+
 ![InsertionSort](https://upload.wikimedia.org/wikipedia/commons/0/0f/Insertion-sort-example-300px.gif)
