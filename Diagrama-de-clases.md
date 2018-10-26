@@ -1,0 +1,1 @@
+![ClassDiagram](https://github.com/AlvaroVargasM/GoS/blob/master/ImagesWiki/classDiagram.png)
